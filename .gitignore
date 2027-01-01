@@ -1,0 +1,12 @@
+# Downloaded data
+beijing.zip
+*.xls
+
+# Created by reproduce.py
+src/inputs/
+src/results/
+src/figures/
+src/tables/
+src/revision/
+*.exe
+__pycache__/
